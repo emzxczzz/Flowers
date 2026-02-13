@@ -1,0 +1,98 @@
+body {
+    margin: 0;
+    height: 100vh;
+    background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Segoe UI', sans-serif;
+    overflow: hidden;
+}
+
+/* Title */
+h1 {
+    color: rgb(0, 0, 0);
+    font-size: 40px;
+    margin-bottom: 100px;
+    text-shadow: 0 0 10px rgba(255, 255, 255, 0.8);
+    animation: glow 2s infinite alternate;
+}
+
+@keyframes glow {
+    from { text-shadow: 0 0 10px white; }
+    to { text-shadow: 0 0 25px #ff4d6d; }
+}
+
+/* Flower */
+.flower {
+    position: relative;
+    width: 220px;
+    height: 220px;
+    animation: floatFlower 4s ease-in-out infinite;
+}
+
+@keyframes floatFlower {
+    0%,100% { transform: translateY(0px); }
+    50% { transform: translateY(-15px); }
+}
+
+/* Petals */
+.petal {
+    width: 110px;
+    height: 110px;
+    background: radial-gradient(circle, pink, rgb(224, 127, 143));
+    border-radius: 50%;
+    position: absolute;
+    box-shadow: 0 0 20px rgba(85, 33, 43, 0.836);
+}
+
+.petal:nth-child(1) { top: 0; left: 55px; }
+.petal:nth-child(2) { top: 55px; left: 0; }
+.petal:nth-child(3) { top: 55px; left: 110px; }
+.petal:nth-child(4) { top: 110px; left: 55px; }
+
+/* Flower center */
+.center {
+    width: 80px;
+    height: 80px;
+    background: radial-gradient(circle, pink, #ff758f);
+    border-radius: 50%;
+    position: absolute;
+    top: 70px;
+    left: 70px;
+    box-shadow: 0 0 20px pink;
+}
+
+/* Stem */
+.stem {
+    width: 10px;
+    height: 220px;
+    background: linear-gradient(green, darkgreen);
+    position: absolute;
+    top: 160px;
+    left: 105px;
+    border-radius: 5px;
+}
+
+/* Floating Hearts */
+.heart {
+    position: absolute;
+    color: rgb(214, 162, 171);
+    font-size: 20px;
+    animation: floatUp 6s linear infinite;
+}
+
+@keyframes floatUp {
+    0% {
+        transform: translateY(100vh);
+        opacity: 0;
+    }
+    50% {
+        opacity: 1;
+    }
+    100% {
+        transform: translateY(-100px);
+        opacity: 0;
+    }
+}
